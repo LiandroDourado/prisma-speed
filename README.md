@@ -66,7 +66,7 @@ Veja [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Versões
 
-A versão atual é a **1.3.1**. O número muda a cada atualização; veja o [histórico de versões](CHANGELOG.md).
+A versão atual é a **1.4.0**. O número muda a cada atualização; veja o [histórico de versões](CHANGELOG.md).
 
 ## Créditos e licença
 

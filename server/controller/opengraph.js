@@ -40,8 +40,8 @@ async function generateOpenGraphImage(req) {
   const logo = await readAsset(req, "/assets/img/logo192.png");
 
   const timeZone = Intl.DateTimeFormat().resolvedOptions().timeZone;
-  const date = moment().tz(timeZone).format("MM/DD/YYYY");
-  const time = moment().tz(timeZone).format("h:mm A z");
+  const date = moment().tz(timeZone).format("DD/MM/YYYY");
+  const time = moment().tz(timeZone).format("HH:mm");
 
   const markup = html`
     <div
@@ -49,23 +49,12 @@ async function generateOpenGraphImage(req) {
     >
       <div tw="w-full flex-row flex justify-between items-center">
         <div tw="flex flex-row items-center -mt-4">
-          <div tw="h-full items-start flex">
-            <svg
-              width="100"
-              height="100"
-              aria-hidden="true"
-              focusable="false"
-              data-prefix="fas"
-              data-icon="server"
-              role="img"
-              xmlns="http://www.w3.org/2000/svg"
-              viewBox="0 0 512 512"
-            >
-              <path
-                fill="currentColor"
-                d="M64 32C28.7 32 0 60.7 0 96v64c0 35.3 28.7 64 64 64H448c35.3 0 64-28.7 64-64V96c0-35.3-28.7-64-64-64H64zm280 72a24 24 0 1 1 0 48 24 24 0 1 1 0-48zm48 24a24 24 0 1 1 48 0 24 24 0 1 1 -48 0zM64 288c-35.3 0-64 28.7-64 64v64c0 35.3 28.7 64 64 64H448c35.3 0 64-28.7 64-64V352c0-35.3-28.7-64-64-64H64zm280 72a24 24 0 1 1 0 48 24 24 0 1 1 0-48zm56 24a24 24 0 1 1 48 0 24 24 0 1 1 -48 0z"
-              ></path>
-            </svg>
+          <div tw="h-full items-center flex">
+            <img
+              height=${110}
+              width=${110}
+              src="data:image/png;base64,${logo.toString("base64")}"
+            />
           </div>
           <p tw="text-[100px] leading-[74px] font-bold m-0 ml-4 p-0">Prisma Speed</p>
         </div>
@@ -75,14 +64,6 @@ async function generateOpenGraphImage(req) {
             <span tw="text-4xl  leading-[30px] text-slate-500 m-0 p-0">
               ${time}
             </span>
-          </div>
-          <div tw="flex h-[100px] w-[100px] mr-[50px]">
-            <img
-              tw="-mt-[50px]"
-              height=${200}
-              width=${200}
-              src="data:image/png;base64,${logo.toString("base64")}"
-            />
           </div>
         </div>
       </div>

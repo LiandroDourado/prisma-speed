@@ -31,30 +31,34 @@
     <feColorMatrix in="b" type="matrix" values="1 0 0 0 0.98  0 1 0 0 0.62  0 0 1 0 0.08  0 0 0 0.55 0"/>
     <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
   </filter>
-</defs><ellipse cx="124.0" cy="210" rx="99.36" ry="9" fill="#0b1022" opacity="0.35" filter="url(#soft)"/>
-<g transform="rotate(-9 48.4 114)"><rect x="41.9" y="46" width="13" height="72" rx="6.5" fill="url(#ant)"/><rect x="45.4" y="52" width="3" height="50" rx="1.5" fill="#ffffff" opacity="0.18"/></g>
-<g transform="rotate(9 199.6 114)"><rect x="193.1" y="46" width="13" height="72" rx="6.5" fill="url(#ant)"/><rect x="196.6" y="52" width="3" height="50" rx="1.5" fill="#ffffff" opacity="0.18"/></g>
+</defs><defs>
+<linearGradient id="bblue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b9dff"/><stop offset="1" stop-color="#2563eb"/></linearGradient>
+<linearGradient id="borange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fdba74"/><stop offset="1" stop-color="#ea580c"/></linearGradient>
+<filter id="bdrop" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#0b1022" flood-opacity="0.30"/></filter>
+</defs><ellipse cx="121.0" cy="226" rx="107.64" ry="9" fill="#0b1022" opacity="0.35" filter="url(#soft)"/>
+<g transform="rotate(-9 39.1 96)"><rect x="32.6" y="12" width="13" height="88" rx="6.5" fill="url(#ant)"/><rect x="36.1" y="18" width="3" height="66" rx="1.5" fill="#ffffff" opacity="0.18"/></g>
+<g transform="rotate(9 202.9 96)"><rect x="196.4" y="12" width="13" height="88" rx="6.5" fill="url(#ant)"/><rect x="199.9" y="18" width="3" height="66" rx="1.5" fill="#ffffff" opacity="0.18"/></g>
 <g filter="url(#drop)">
-<rect x="16" y="114" width="216" height="80" rx="16" fill="url(#body)"/>
-<rect x="16" y="108" width="216" height="22" rx="11" fill="url(#lid)"/>
-<rect x="26" y="110.5" width="196" height="3" rx="1.5" fill="#ffffff" opacity="0.9"/>
-<rect x="16" y="125" width="216" height="5" fill="#1c2340" opacity="0.18"/>
+<rect x="4" y="96" width="234" height="114" rx="16" fill="url(#body)"/>
+<rect x="4" y="90" width="234" height="22" rx="11" fill="url(#lid)"/>
+<rect x="14" y="92.5" width="214" height="3" rx="1.5" fill="#ffffff" opacity="0.9"/>
+<rect x="4" y="107" width="234" height="5" fill="#1c2340" opacity="0.18"/>
 </g>
-<rect x="36" y="145" width="112.3" height="7" rx="3.5" fill="url(#bar)" filter="url(#glow)" opacity="0.9"/>
-<rect x="36" y="145" width="112.3" height="7" rx="3.5" fill="url(#bar)"/>
-<circle cx="43.0" cy="172" r="7.5" fill="#4ade80" opacity="0.45" filter="url(#glow)"/>
-<circle cx="43.0" cy="172" r="4.6" fill="#4ade80"/>
-<circle cx="41.6" cy="170.6" r="1.4" fill="#ffffff" opacity="0.8"/>
-<circle cx="65.0" cy="172" r="7.5" fill="#4ade80" opacity="0.45" filter="url(#glow)"/>
-<circle cx="65.0" cy="172" r="4.6" fill="#4ade80"/>
-<circle cx="63.6" cy="170.6" r="1.4" fill="#ffffff" opacity="0.8"/>
-<circle cx="87.0" cy="172" r="7.5" fill="#4ade80" opacity="0.45" filter="url(#glow)"/>
-<circle cx="87.0" cy="172" r="4.6" fill="#4ade80"/>
-<circle cx="85.6" cy="170.6" r="1.4" fill="#ffffff" opacity="0.8"/>
-<circle cx="109.0" cy="172" r="7.5" fill="#4ade80" opacity="0.45" filter="url(#glow)"/>
-<circle cx="109.0" cy="172" r="4.6" fill="#4ade80"/>
-<circle cx="107.6" cy="170.6" r="1.4" fill="#ffffff" opacity="0.8"/>
-<rect x="169.0" y="165" width="11" height="13" rx="2.5" fill="url(#port)" stroke="#4a5785" stroke-width="1"/>
-<rect x="184.0" y="165" width="11" height="13" rx="2.5" fill="url(#port)" stroke="#4a5785" stroke-width="1"/>
-<rect x="199.0" y="165" width="11" height="13" rx="2.5" fill="url(#port)" stroke="#4a5785" stroke-width="1"/>
-<rect x="186" y="144" width="28" height="9" rx="4.5" fill="#5b6a9b" opacity="0.55"/><g filter="url(#drop)"><circle cx="204" cy="196" r="34" fill="#ffffff"/><circle cx="204" cy="196" r="29" fill="url(#badge)"/></g><g transform="rotate(0 204.0 196.0)"><polygon points="205.7,174.6 192.0,199.1 203.1,199.1 198.3,217.4 216.3,190.6 205.4,190.6 213.7,174.6" fill="#ffffff" stroke="#ffffff" stroke-width="0" stroke-linejoin="round"/></g></svg>
+<rect x="24" y="142" width="121.7" height="7" rx="3.5" fill="url(#bar)" filter="url(#glow)" opacity="0.9"/>
+<rect x="24" y="142" width="121.7" height="7" rx="3.5" fill="url(#bar)"/>
+<circle cx="31.0" cy="180" r="7.5" fill="#4ade80" opacity="0.45" filter="url(#glow)"/>
+<circle cx="31.0" cy="180" r="4.6" fill="#4ade80"/>
+<circle cx="29.6" cy="178.6" r="1.4" fill="#ffffff" opacity="0.8"/>
+<circle cx="53.0" cy="180" r="7.5" fill="#4ade80" opacity="0.45" filter="url(#glow)"/>
+<circle cx="53.0" cy="180" r="4.6" fill="#4ade80"/>
+<circle cx="51.6" cy="178.6" r="1.4" fill="#ffffff" opacity="0.8"/>
+<circle cx="75.0" cy="180" r="7.5" fill="#4ade80" opacity="0.45" filter="url(#glow)"/>
+<circle cx="75.0" cy="180" r="4.6" fill="#4ade80"/>
+<circle cx="73.6" cy="178.6" r="1.4" fill="#ffffff" opacity="0.8"/>
+<circle cx="97.0" cy="180" r="7.5" fill="#4ade80" opacity="0.45" filter="url(#glow)"/>
+<circle cx="97.0" cy="180" r="4.6" fill="#4ade80"/>
+<circle cx="95.6" cy="178.6" r="1.4" fill="#ffffff" opacity="0.8"/>
+<rect x="175.0" y="173" width="11" height="13" rx="2.5" fill="url(#port)" stroke="#4a5785" stroke-width="1"/>
+<rect x="190.0" y="173" width="11" height="13" rx="2.5" fill="url(#port)" stroke="#4a5785" stroke-width="1"/>
+<rect x="205.0" y="173" width="11" height="13" rx="2.5" fill="url(#port)" stroke="#4a5785" stroke-width="1"/>
+<rect x="192" y="141" width="28" height="9" rx="4.5" fill="#5b6a9b" opacity="0.55"/><g filter="url(#bdrop)"><circle cx="197" cy="197" r="57" fill="#ffffff"/><circle cx="197" cy="197" r="48.4" fill="url(#borange)"/></g><path d="M171.3 215.2 A29.64 29.64 0 1 1 222.7 215.2" stroke="#ffffff" stroke-width="5.9" fill="none" stroke-linecap="round"/><path d="M177.7 197.0 L182.4 197.8" stroke="#ffffff" stroke-width="3.0" stroke-linecap="round" opacity=".85"/><path d="M184.4 185.4 L187.5 189.1" stroke="#ffffff" stroke-width="3.0" stroke-linecap="round" opacity=".85"/><path d="M197.0 180.9 L197.0 185.6" stroke="#ffffff" stroke-width="3.0" stroke-linecap="round" opacity=".85"/><path d="M209.6 185.4 L206.5 189.1" stroke="#ffffff" stroke-width="3.0" stroke-linecap="round" opacity=".85"/><path d="M216.3 197.0 L211.6 197.8" stroke="#ffffff" stroke-width="3.0" stroke-linecap="round" opacity=".85"/><path d="M197 200.42 L215.5 189.7" stroke="#ffffff" stroke-width="4.4" stroke-linecap="round"/><circle cx="197" cy="200.42" r="5.9" fill="#ffffff"/></svg>

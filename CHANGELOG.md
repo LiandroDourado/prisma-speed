@@ -6,6 +6,13 @@ O número da versão muda a cada atualização, por menor que seja:
 - **Função ou visual novo:** sobe o número do meio (1.3.1 → 1.4.0)
 - **Mudança grande:** sobe o primeiro número (1.4.0 → 2.0.0)
 
+## 1.4.0 — 12/12/2026
+- Novo ícone principal: roteador com selo laranja de velocímetro, maior e ocupando o quadro todo
+- Mesmo ícone na aba do navegador, no menu, na tela "Sobre", na tela de servidores,
+  na imagem de compartilhamento, no app do celular e no ZimaOS
+- Imagem de compartilhamento com o ícone inteiro ao lado do nome e data no formato dd/mm/aaaa
+- Para o ZimaOS mostrar o ícone novo, importe o `docker-compose.yml` de novo
+
 ## 1.3.1 — 12/12/2026
 - Pacote do ZimaOS enxuto: de 5.249 para cerca de 160 arquivos e de 72 MB para 16 MB
   (o servidor passa a ser um único arquivo `app/server.js`)
