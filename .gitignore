@@ -21,4 +21,4 @@
 
 # docs
 /docs/.vitepress/dist
-/docs/.vitepress/cache
+/docs/.vitepress/cache/dist

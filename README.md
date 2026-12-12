@@ -30,7 +30,8 @@
 
 ## Instalação no ZimaOS
 
-1. Baixe o arquivo `prisma-speed-zimaos.zip` na página de [Releases](../../releases) e descompacte.
+1. Baixe o arquivo `prisma-speed-zimaos.zip` na página de [Releases](../../releases) e descompacte
+   (ou gere o pacote com `bash scripts/package-zimaos.sh`).
 2. Copie a pasta `prisma-speed` para `/DATA/AppData`.
 3. Na App Store do ZimaOS, clique em **+** → **Instalar aplicativo personalizado** e importe o arquivo `docker-compose.yml`.
 4. Abra `http://IP-DO-ZIMAOS:5216`.
