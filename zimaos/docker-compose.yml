@@ -59,7 +59,7 @@ x-casaos:
     pt_BR: Faz testes de velocidade automáticos e mostra download, upload, ping e jitter em gráficos, com tema claro e escuro.
     en_us: Runs automatic speed tests and charts download, upload, ping and jitter, with light and dark themes.
   # Ícone servido pelo próprio Prisma Speed. Se não aparecer, troque "zimaos.local" pelo IP do ZimaOS.
-  icon: http://zimaos.local:5216/assets/img/icon-maskable.png
+  icon: http://zimaos.local:5216/assets/img/icon-zimaos.png
   index: /
   port_map: "5216"
   scheme: http

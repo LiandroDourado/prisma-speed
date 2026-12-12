@@ -41,7 +41,7 @@ Observações
 
 Ícone no painel do ZimaOS
   O ícone é carregado do próprio Prisma Speed em
-  http://zimaos.local:5216/assets/img/icon-maskable.png
+  http://zimaos.local:5216/assets/img/icon-zimaos.png
   Se o ícone não aparecer, troque "zimaos.local" pelo IP do seu ZimaOS na
   linha "icon:" do docker-compose.yml antes de importar (ou edite o ícone
   nas configurações do app depois de instalado).
