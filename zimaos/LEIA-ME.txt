@@ -1,0 +1,63 @@
+Prisma Speed — testes de velocidade da internet (baseado no MySpeed)
+=====================================================================
+
+O que tem nesta pasta
+  app/                 o programa já compilado (não precisa compilar nada)
+  data/                onde ficam o banco de dados e o histórico (até 12 meses)
+  docker-compose.yml   arquivo YAML para instalar no ZimaOS
+
+Instalação no ZimaOS
+  1. Copie a pasta "prisma-speed" inteira para dentro de /DATA/AppData
+     O resultado deve ficar assim:
+        /DATA/AppData/prisma-speed/app
+        /DATA/AppData/prisma-speed/data
+        /DATA/AppData/prisma-speed/docker-compose.yml
+     (Pelo app Arquivos do ZimaOS, a pasta AppData aparece dentro de "DATA".)
+
+  2. No painel do ZimaOS, abra a App Store, clique no "+" (canto superior
+     direito) e escolha "Instalar um aplicativo personalizado" / "Import".
+
+  3. Na aba de Docker Compose, envie o arquivo docker-compose.yml desta pasta
+     (ou copie e cole o conteúdo dele) e clique em Enviar/Instalar.
+
+  4. Na primeira vez o ZimaOS baixa a imagem "oven/bun" (cerca de 100 MB) e o
+     Prisma Speed baixa o programa de teste de velocidade. Isso pode levar 1 a 2
+     minutos.
+
+  5. Abra http://IP-DO-ZIMAOS:5216 (ou clique no ícone do Prisma Speed no painel).
+     Escolha o provedor de teste (Ookla, LibreSpeed ou Cloudflare) e, em
+     Configurações > Valores ideais, informe a velocidade contratada para ver
+     a linha tracejada e a "Qualidade da conexão".
+
+Observações
+  - A porta é 5216. Se ela já estiver em uso, troque o primeiro número em
+    "published" no YAML (por exemplo "5300").
+  - O fuso horário é America/Sao_Paulo. Pode ser trocado na variável TZ.
+  - O histórico é guardado por no máximo 12 meses. Testes mais antigos são
+    apagados automaticamente. Use Configurações > Gerenciar o armazenamento >
+    Exportar (CSV ou JSON) se quiser guardar uma cópia.
+  - Para fazer backup, copie a pasta /DATA/AppData/prisma-speed/data.
+  - Funciona em ZimaOS com processador Intel/AMD (x86_64) e ARM64.
+
+Ícone no painel do ZimaOS
+  O ícone é carregado do próprio Prisma Speed em
+  http://zimaos.local:5216/assets/img/icon-maskable.png
+  Se o ícone não aparecer, troque "zimaos.local" pelo IP do seu ZimaOS na
+  linha "icon:" do docker-compose.yml antes de importar (ou edite o ícone
+  nas configurações do app depois de instalado).
+
+Já instalou a versão anterior ("myspeed")?
+  1. Pare e desinstale o app "MySpeed" no ZimaOS.
+  2. Copie a pasta /DATA/AppData/myspeed/data para
+     /DATA/AppData/prisma-speed/data (assim o histórico continua).
+  3. Instale o Prisma Speed com o novo docker-compose.yml.
+  Depois de conferir que está tudo certo, pode apagar /DATA/AppData/myspeed.
+
+Já usava o MySpeed oficial?
+  Pare o app antigo e copie o arquivo storage.db da pasta de dados dele para
+  /DATA/AppData/prisma-speed/data antes de instalar. Atenção: testes com mais de
+  12 meses serão apagados.
+
+Créditos
+  Prisma Speed é baseado no MySpeed (https://github.com/gnmyt/myspeed),
+  de gnmyt, distribuído sob a licença MIT. Veja o arquivo LICENSE.

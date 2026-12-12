@@ -1,0 +1,16 @@
+name: Pedir um recurso
+description: Sugira uma melhoria ou uma função nova
+labels: ["sugestão"]
+body:
+  - type: textarea
+    id: ideia
+    attributes:
+      label: Qual é a sua ideia?
+    validations:
+      required: true
+  - type: textarea
+    id: motivo
+    attributes:
+      label: Por que ela ajudaria?
+    validations:
+      required: true

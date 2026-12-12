@@ -1,0 +1,161 @@
+@use "@/common/styles/colors" as *
+
+header.topbar
+  position: relative
+  z-index: 200
+  padding: 24px 2rem 22px
+
+.topbar-main
+  display: flex
+  align-items: center
+  justify-content: space-between
+  gap: 16px
+  flex-wrap: wrap
+  color: $white
+
+.topbar-left
+  min-width: 0
+
+  h1
+    font-size: 22px
+    font-weight: 700
+    letter-spacing: -0.01em
+    margin: 0
+
+.topbar-sub
+  display: flex
+  align-items: center
+  flex-wrap: wrap
+  gap: 8px
+  color: $subtext
+  font-size: 13px
+  margin-top: 4px
+
+.topbar-node
+  cursor: pointer
+  &:hover
+    color: $white
+
+.status-dot
+  width: 8px
+  height: 8px
+  border-radius: 50%
+  background: $ok
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--ok) 20%, transparent)
+
+  &.running
+    background: $down
+    animation: pulse 1.6s infinite
+  &.paused
+    background: $accent-warning
+    box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent-warning) 20%, transparent)
+
+.demo-info
+  cursor: pointer
+  color: $accent-primary
+  font-weight: 600
+
+.topbar-right
+  display: flex
+  align-items: center
+  gap: 10px
+  flex-wrap: wrap
+
+.topbar-btn
+  border: 1px solid $border
+  background: $surface
+  color: $white
+  padding: 9px 14px
+  border-radius: 10px
+  font: inherit
+  font-size: 14px
+  font-weight: 600
+  cursor: pointer
+  display: flex
+  align-items: center
+  gap: 8px
+  min-height: 38px
+  transition: filter 0.15s ease, background 0.15s ease
+
+  &:hover
+    background: $surface-2
+
+  &.icon-only
+    width: 38px
+    padding: 0
+    justify-content: center
+
+  &.primary
+    background: $down
+    border-color: $down
+    color: var(--on-accent)
+    &:hover
+      filter: brightness(1.08)
+
+  &.running
+    opacity: 0.8
+    cursor: progress
+
+.header-icon
+  cursor: pointer
+  width: 22px
+  height: 22px
+  color: $subtext
+
+.update-icon
+  animation: pulse-update 2s infinite
+  border-radius: 150px
+
+@keyframes pulse-update
+  0%
+    box-shadow: 0 0 0 0 $accent-warning
+  70%
+    box-shadow: 0 0 0 10px transparent
+  100%
+    box-shadow: 0 0 0 0 transparent
+
+@keyframes pulse
+  0%
+    opacity: 1
+  50%
+    opacity: 0.4
+  100%
+    opacity: 1
+
+header.topbar .dropdown-content
+  margin-right: 2rem
+  top: 100%
+
+@media (max-width: 900px)
+  header.topbar
+    padding: 18px 1rem 16px
+    .dropdown-content
+      margin-right: 1rem
+
+@media (max-width: 520px)
+  .topbar-btn.primary span
+    display: none
+
+header.topbar .dropdown-content
+  border-radius: 14px
+  border-color: $border
+  background: $surface
+  box-shadow: var(--shadow)
+  padding: 12px
+
+  h2
+    font-size: 13px
+    font-weight: 600
+    padding: 2px 8px 6px
+
+  .dropdown-item
+    border-radius: 8px
+    padding: 2px 8px
+
+  .dropdown-item *
+    font-size: 14px
+    font-weight: 500
+
+  .dropdown-item svg
+    width: 16px
+    height: 16px

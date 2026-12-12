@@ -1,0 +1,31 @@
+@use "@/common/styles/colors" as *
+
+.theme-toggle
+  display: flex
+  background: $surface
+  border: 1px solid $border
+  border-radius: 10px
+  padding: 3px
+
+  button
+    display: flex
+    align-items: center
+    gap: 6px
+    border: 0
+    background: none
+    color: $subtext
+    padding: 6px 10px
+    border-radius: 7px
+    cursor: pointer
+    font: inherit
+    font-weight: 600
+    font-size: 12px
+
+    &.on
+      background: $surface-2
+      color: $white
+      box-shadow: var(--shadow)
+
+@media (max-width: 520px)
+  .theme-toggle span
+    display: none

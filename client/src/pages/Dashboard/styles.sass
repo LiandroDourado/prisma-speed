@@ -1,0 +1,344 @@
+@use "@/common/styles/colors" as *
+
+.dashboard
+  width: 100%
+  max-width: 1440px
+  color: $white
+  font-size: 14px
+
+  h2
+    font-size: 15px
+    font-weight: 650
+    margin: 0
+
+  p
+    margin: 0
+
+.dash-grid
+  display: grid
+  gap: 16px
+
+  &.kpis
+    grid-template-columns: repeat(4, minmax(0, 1fr))
+
+  &.row2
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr)
+    margin-top: 16px
+
+  &.row3
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr)
+    margin-top: 16px
+
+.dash-card
+  background: $surface
+  border: 1px solid $border
+  border-radius: 14px
+  padding: 18px
+  box-shadow: var(--shadow)
+  min-width: 0
+  box-sizing: border-box
+
+  &.mt
+    margin-top: 16px
+
+  &.skeleton
+    height: 150px
+    background: linear-gradient(90deg, var(--surface) 25%, var(--surface-2) 50%, var(--surface) 75%)
+    background-size: 200% 100%
+    animation: dash-shimmer 1.5s infinite
+
+    &.tall
+      height: 360px
+      margin-top: 16px
+
+@keyframes dash-shimmer
+  0%
+    background-position: 200% 0
+  100%
+    background-position: -200% 0
+
+.dash-empty
+  text-align: center
+  padding: 48px 24px
+  display: flex
+  flex-direction: column
+  align-items: center
+  gap: 12px
+
+  p
+    color: $subtext
+    max-width: 52ch
+
+.kpi-label
+  display: flex
+  align-items: center
+  gap: 8px
+  color: $subtext
+  font-weight: 500
+  font-size: 13px
+
+  .sw
+    width: 10px
+    height: 10px
+    border-radius: 3px
+    flex-shrink: 0
+
+.kpi-val
+  font-size: 30px
+  font-weight: 700
+  margin: 10px 0 4px
+  letter-spacing: -0.02em
+  font-variant-numeric: tabular-nums
+
+  small
+    font-size: 14px
+    color: $subtext
+    font-weight: 500
+    margin-left: 4px
+
+.kpi-delta
+  font-size: 12px
+  font-weight: 600
+
+  &.good
+    color: $ok
+  &.bad
+    color: $accent-danger
+
+  span
+    color: $subtext
+    font-weight: 500
+
+.kpi-spark
+  height: 38px
+  margin-top: 10px
+
+.card-h
+  display: flex
+  justify-content: space-between
+  align-items: flex-start
+  margin-bottom: 14px
+  gap: 12px
+  flex-wrap: wrap
+
+  p
+    color: $subtext
+    font-size: 12px
+    margin-top: 3px
+
+.seg
+  display: flex
+  background: $surface-2
+  border: 1px solid $border
+  border-radius: 9px
+  padding: 3px
+
+  button
+    border: 0
+    background: none
+    color: $subtext
+    font: inherit
+    font-size: 12px
+    font-weight: 600
+    padding: 6px 11px
+    border-radius: 6px
+    cursor: pointer
+
+    &.on
+      background: $surface
+      color: $white
+      box-shadow: var(--shadow)
+
+.legend
+  display: flex
+  flex-wrap: wrap
+  gap: 16px
+  font-size: 12px
+  color: $subtext
+  margin-bottom: 8px
+
+  i
+    display: inline-block
+    width: 10px
+    height: 3px
+    border-radius: 2px
+    margin-right: 6px
+    vertical-align: middle
+
+    &.dashed
+      height: 0
+      border-top: 2px dashed $subtext
+
+.chart-box
+  position: relative
+
+  &.main
+    height: 290px
+  &.year
+    height: 260px
+  &.lat
+    height: 250px
+
+.quality
+  display: flex
+  flex-direction: column
+  align-items: center
+  gap: 12px
+
+  .card-h
+    width: 100%
+
+.ring
+  position: relative
+  width: 180px
+  height: 180px
+
+.ring-c
+  position: absolute
+  inset: 0
+  display: grid
+  place-items: center
+  text-align: center
+  pointer-events: none
+
+  b
+    font-size: 34px
+    display: block
+
+  span
+    color: $subtext
+    font-size: 12px
+
+.qlist
+  width: 100%
+  display: grid
+  gap: 8px
+
+  div
+    display: flex
+    justify-content: space-between
+    font-size: 13px
+    padding: 8px 10px
+    border-radius: 8px
+    background: $surface-2
+
+  em
+    font-style: normal
+    font-weight: 600
+
+.months
+  display: grid
+  grid-template-columns: repeat(12, minmax(0, 1fr))
+  gap: 6px
+  margin-top: 12px
+
+  div
+    text-align: center
+    font-size: 11px
+    color: $subtext
+    padding: 6px 0
+    border-radius: 6px
+    background: $surface-2
+
+  b
+    display: block
+    color: $white
+    font-size: 13px
+
+.heat
+  display: grid
+  grid-template-columns: 34px repeat(24, minmax(0, 1fr))
+  gap: 3px
+  font-size: 10px
+  color: $subtext
+
+  .cell
+    aspect-ratio: 1
+    border-radius: 3px
+
+  .lab
+    display: flex
+    align-items: center
+
+  .hl
+    text-align: center
+
+.scale
+  display: flex
+  align-items: center
+  gap: 8px
+  font-size: 11px
+  color: $subtext
+  margin-top: 10px
+  justify-content: flex-end
+
+  .g
+    width: 120px
+    height: 8px
+    border-radius: 4px
+    background: linear-gradient(90deg, var(--accent-danger), var(--accent-warning), var(--ok))
+
+.tablewrap
+  overflow-x: auto
+
+.dashboard table
+  width: 100%
+  border-collapse: collapse
+  font-variant-numeric: tabular-nums
+
+  th
+    text-align: left
+    color: $subtext
+    font-weight: 500
+    font-size: 12px
+    padding: 8px 10px
+    border-bottom: 1px solid $border
+    white-space: nowrap
+
+  td
+    padding: 11px 10px
+    border-bottom: 1px solid $border
+    font-size: 13px
+    white-space: nowrap
+
+  tr:last-child td
+    border-bottom: 0
+
+  .num
+    text-align: right
+
+.pill
+  font-size: 11px
+  font-weight: 600
+  padding: 3px 8px
+  border-radius: 99px
+
+  &.ok
+    background: color-mix(in srgb, var(--ok) 15%, transparent)
+    color: $ok
+  &.warn
+    background: color-mix(in srgb, var(--accent-warning) 15%, transparent)
+    color: $accent-warning
+  &.bad
+    background: color-mix(in srgb, var(--accent-danger) 15%, transparent)
+    color: $accent-danger
+
+@media (max-width: 1200px)
+  .dash-grid.kpis
+    grid-template-columns: repeat(2, minmax(0, 1fr))
+
+@media (max-width: 900px)
+  .dash-grid.row2, .dash-grid.row3
+    grid-template-columns: minmax(0, 1fr)
+  .months
+    grid-template-columns: repeat(6, minmax(0, 1fr))
+
+@media (max-width: 520px)
+  .kpi-val
+    font-size: 24px
+  .kpi-delta span
+    display: none
+  .heat
+    grid-template-columns: 28px repeat(24, minmax(0, 1fr))
+    gap: 2px
+    font-size: 9px

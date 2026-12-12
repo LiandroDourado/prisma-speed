@@ -1,0 +1,124 @@
+@use "colors" as *
+
+body, html
+  margin: 0
+  height: 100vh
+  overflow-x: hidden
+  background-color: $background
+  font-family: "Inter", sans-serif
+  font-weight: 500
+  color: $white
+  position: relative
+  transition: background-color 0.2s ease
+
+
+#root
+  position: relative
+  z-index: 1
+
+::-webkit-scrollbar
+  width: 12px
+  background: $background
+
+::-webkit-scrollbar-track
+  background: $background
+  border-radius: 10px
+  margin: 5px
+
+::-webkit-scrollbar-thumb
+  background: $light-gray
+  border-radius: 10px
+  border: 3px solid $background
+  min-height: 40px
+
+::-webkit-scrollbar-thumb:hover
+  background: $subtext
+
+::-webkit-scrollbar-thumb:active
+  background: $white
+
+.speedtest-icon
+  font-size: 26pt
+  color: $white
+  margin-right: 10px
+
+.container-icon
+  width: 35px
+  height: 35px
+  color: $white
+  font-size: 26pt
+
+.help-icon
+  cursor: help
+
+.icon-red
+  color: $accent-danger
+
+.icon-error
+  color: $accent-danger
+  filter: brightness(0.9)
+
+.icon-green
+  color: $ok
+
+.icon-orange
+  color: $accent-warning
+
+.icon-blue
+  color: $blue
+
+main
+  display: flex
+  flex-direction: column
+  align-items: center
+  margin-left: 1rem
+  margin-right: 1rem
+
+.app-shell
+  display: grid
+  grid-template-columns: 232px minmax(0, 1fr)
+  min-height: 100vh
+
+.app-content
+  min-width: 0
+  display: flex
+  flex-direction: column
+
+.app-content > main
+  margin: 0
+  padding: 0 2rem 2.5rem
+  min-width: 0
+
+@media (max-width: 900px)
+  .app-shell
+    grid-template-columns: minmax(0, 1fr)
+  .app-content > main
+    padding: 0 1rem 2rem
+
+@keyframes opacity
+  0%
+    opacity: 0
+  100%
+    opacity: 1
+
+@keyframes fadeIn
+  0%
+    opacity: 0
+    transform: scale(0.95)
+    filter: blur(2px)
+  100%
+    opacity: 1
+    transform: scale(1)
+
+@keyframes fadeOut
+  0%
+    opacity: 1
+    transform: scale(1)
+  100%
+    opacity: 0
+    transform: scale(0.95)
+    filter: blur(2px)
+
+@media (max-width: 730px)
+  ::-webkit-scrollbar
+    width: 5px

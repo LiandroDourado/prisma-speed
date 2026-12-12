@@ -1,0 +1,55 @@
+@use "@/common/styles/colors" as *
+
+// Página "Histórico de testes" com o visual novo (cartões iguais aos do painel)
+.history-page
+  width: 100%
+  max-width: 1100px
+  min-width: 0
+
+  .analyse-area, .speedtest
+    background: $surface
+    border: 1px solid $border
+    border-radius: 14px
+    box-shadow: var(--shadow)
+    backdrop-filter: none
+    -webkit-backdrop-filter: none
+
+  .analyse-area
+    margin-top: 0
+    padding: 1.5rem 1rem
+    flex-wrap: wrap
+    gap: 0.5rem
+
+  .speedtest
+    margin-bottom: 1rem
+    padding: 1rem 1.5rem
+
+    &:hover
+      border-color: $down
+      transform: translateY(-2px)
+
+  .inner-container
+    margin-left: 1.25rem
+    margin-right: 1.25rem
+
+  .container-text
+    font-size: 15pt
+    margin-left: 12px
+
+  .container-subtext
+    font-size: 11pt
+
+  .container-main h2
+    font-size: 20pt
+    margin: 0.6rem
+
+  .speedtest-icon, .container-icon
+    font-size: 16pt
+    width: 22px
+    height: 22px
+
+  .speedtest h2
+    font-size: 16pt
+
+  .jitter-suffix
+    font-size: 11pt

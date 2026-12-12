@@ -1,0 +1,65 @@
+name: prisma-speed
+
+services:
+  prisma-speed:
+    image: oven/bun:1
+    container_name: prisma-speed
+    working_dir: /myspeed
+    command: ["bun", "run", "server/index.js"]
+    restart: unless-stopped
+    ports:
+      - target: 5216
+        published: "5216"
+        protocol: tcp
+    environment:
+      TZ: America/Sao_Paulo
+    volumes:
+      - type: bind
+        source: /DATA/AppData/prisma-speed/app
+        target: /myspeed
+      - type: bind
+        source: /DATA/AppData/prisma-speed/data
+        target: /myspeed/data
+    x-casaos:
+      envs:
+        - container: TZ
+          description:
+            pt_BR: Fuso horário usado nos gráficos
+            en_us: Time zone used in charts
+      ports:
+        - container: "5216"
+          description:
+            pt_BR: Porta da interface web
+            en_us: Web UI port
+      volumes:
+        - container: /myspeed
+          description:
+            pt_BR: Programa Prisma Speed (pasta app)
+            en_us: Prisma Speed program (app folder)
+        - container: /myspeed/data
+          description:
+            pt_BR: Banco de dados com o histórico (até 12 meses)
+            en_us: Database with history (up to 12 months)
+
+x-casaos:
+  architectures:
+    - amd64
+    - arm64
+  main: prisma-speed
+  author: Prisma Speed (baseado no MySpeed, de gnmyt)
+  developer: gnmyt
+  category: Network
+  title:
+    pt_BR: Prisma Speed
+    en_us: Prisma Speed
+  tagline:
+    pt_BR: Testes de velocidade da internet com histórico de 12 meses
+    en_us: Internet speed tests with 12-month history
+  description:
+    pt_BR: Faz testes de velocidade automáticos e mostra download, upload, ping e jitter em gráficos, com tema claro e escuro.
+    en_us: Runs automatic speed tests and charts download, upload, ping and jitter, with light and dark themes.
+  # Ícone servido pelo próprio Prisma Speed. Se não aparecer, troque "zimaos.local" pelo IP do ZimaOS.
+  icon: http://zimaos.local:5216/assets/img/icon-maskable.png
+  index: /
+  port_map: "5216"
+  scheme: http

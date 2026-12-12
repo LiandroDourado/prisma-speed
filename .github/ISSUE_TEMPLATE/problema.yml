@@ -1,0 +1,30 @@
+name: Relatar um problema
+description: Algo não está funcionando como deveria
+labels: ["problema"]
+body:
+  - type: textarea
+    id: descricao
+    attributes:
+      label: O que aconteceu?
+      description: Descreva o problema e o que você esperava que acontecesse.
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: Como reproduzir
+      placeholder: |
+        1. Abrir o painel
+        2. Clicar em ...
+        3. Ver o erro
+    validations:
+      required: true
+  - type: input
+    id: ambiente
+    attributes:
+      label: Onde está instalado
+      placeholder: ZimaOS 1.x, Docker, navegador Chrome...
+  - type: textarea
+    id: prints
+    attributes:
+      label: Prints ou registros (opcional)
