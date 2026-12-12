@@ -1,5 +1,6 @@
 Prisma Speed — testes de velocidade da internet (baseado no MySpeed)
 =====================================================================
+Versão: 1.3.0 (histórico de mudanças em CHANGELOG.md)
 
 O que tem nesta pasta
   app/                 o programa já compilado (não precisa compilar nada)

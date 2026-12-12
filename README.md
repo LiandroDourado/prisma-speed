@@ -64,6 +64,10 @@ O código só é alterado pelo mantenedor. Sugestões e correções são bem-vin
 [issues](../../issues) (relatar problemas ou pedir recursos) e por pull requests, que são revisados antes de qualquer mudança.
 Veja [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## Versões
+
+A versão atual é a **1.3.0**. O número muda a cada atualização; veja o [histórico de versões](CHANGELOG.md).
+
 ## Créditos e licença
 
 O Prisma Speed é baseado no [MySpeed](https://github.com/gnmyt/myspeed), criado por
