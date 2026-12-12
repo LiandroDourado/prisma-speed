@@ -1,9 +1,9 @@
 Prisma Speed — testes de velocidade da internet (baseado no MySpeed)
 =====================================================================
-Versão: 1.3.0 (histórico de mudanças em CHANGELOG.md)
+Versão: 1.3.1 (histórico de mudanças em CHANGELOG.md)
 
 O que tem nesta pasta
-  app/                 o programa já compilado (não precisa compilar nada)
+  app/                 o programa já pronto (server.js + interface), não precisa compilar nada
   data/                onde ficam o banco de dados e o histórico (até 12 meses)
   docker-compose.yml   arquivo YAML para instalar no ZimaOS
 
@@ -39,6 +39,14 @@ Observações
     Exportar (CSV ou JSON) se quiser guardar uma cópia.
   - Para fazer backup, copie a pasta /DATA/AppData/prisma-speed/data.
   - Funciona em ZimaOS com processador Intel/AMD (x86_64) e ARM64.
+
+Atualizar para uma versão nova
+  1. Pare o app no ZimaOS.
+  2. Substitua a pasta /DATA/AppData/prisma-speed/app pela do zip novo.
+     Não mexa na pasta data: é nela que fica o histórico.
+  3. Inicie o app de novo.
+  Ao atualizar de 1.3.0 ou anterior para 1.3.1 ou posterior, importe também o
+  docker-compose.yml novo uma vez (o comando que inicia o programa mudou).
 
 Ícone no painel do ZimaOS
   O ícone é carregado do próprio Prisma Speed em

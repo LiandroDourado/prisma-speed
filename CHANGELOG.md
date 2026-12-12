@@ -6,6 +6,11 @@ O número da versão muda a cada atualização, por menor que seja:
 - **Função ou visual novo:** sobe o número do meio (1.3.1 → 1.4.0)
 - **Mudança grande:** sobe o primeiro número (1.4.0 → 2.0.0)
 
+## 1.3.1 — 12/12/2026
+- Pacote do ZimaOS enxuto: de 5.249 para cerca de 160 arquivos e de 72 MB para 16 MB
+  (o servidor passa a ser um único arquivo `app/server.js`)
+- Quem já instalou precisa importar o `docker-compose.yml` novo uma vez
+
 ## 1.3.0 — 12/12/2026
 - Ícones internos ilustrados no mesmo estilo do ícone principal (35 ícones)
 

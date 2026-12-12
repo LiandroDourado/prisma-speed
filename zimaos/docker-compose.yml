@@ -5,7 +5,7 @@ services:
     image: oven/bun:1
     container_name: prisma-speed
     working_dir: /myspeed
-    command: ["bun", "run", "server/index.js"]
+    command: ["bun", "run", "server.js"]
     restart: unless-stopped
     ports:
       - target: 5216
