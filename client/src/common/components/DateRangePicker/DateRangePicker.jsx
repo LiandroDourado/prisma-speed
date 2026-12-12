@@ -1,6 +1,6 @@
 import {getLocale} from "@/i18n";
 import { useState, useRef, useEffect, useMemo } from "react";
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {FontAwesomeIcon} from "@/common/components/Icon";
 import { faCalendar, faChevronLeft, faChevronRight } from "@fortawesome/free-solid-svg-icons";
 import { t } from "i18next";
 import "./styles.sass";

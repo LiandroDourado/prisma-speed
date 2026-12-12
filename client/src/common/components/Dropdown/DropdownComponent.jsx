@@ -18,7 +18,7 @@ import {StatusContext} from "@/common/contexts/Status";
 import {useAlert} from "@/common/contexts/Alert";
 import {postRequest} from "@/common/utils/RequestUtil";
 import {t} from "i18next";
-import {FontAwesomeIcon} from "@fortawesome/react-fontawesome";
+import {FontAwesomeIcon} from "@/common/components/Icon";
 import {ToastNotificationContext} from "@/common/contexts/ToastNotification";
 import {IntegrationDialog} from "@/common/components/IntegrationDialog";
 import LanguageDialog from "@/common/components/LanguageDialog";
@@ -122,7 +122,7 @@ const DropdownComponent = ({isOpen, switchDropdown}) => {
                                         switchDropdown();
                                         entry.run();
                                     }} key={entry.run}>
-                                        <FontAwesomeIcon icon={entry.icon}/>
+                                        <FontAwesomeIcon icon={entry.icon} illustrated/>
                                         <h3>{entry.text}</h3>
                                     </div>);
                                 } else return (<div className="center" key={entry.key}>

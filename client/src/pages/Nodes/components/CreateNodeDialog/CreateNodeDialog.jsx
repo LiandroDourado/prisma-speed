@@ -3,7 +3,7 @@ import {useAlert} from "@/common/contexts/Alert";
 import React, {useContext, useState} from "react";
 import "./styles.sass";
 import {t} from "i18next";
-import {FontAwesomeIcon} from "@fortawesome/react-fontawesome";
+import {FontAwesomeIcon} from "@/common/components/Icon";
 import {faCircleInfo, faServer, faSpinner} from "@fortawesome/free-solid-svg-icons";
 import {baseRequest} from "@/common/utils/RequestUtil";
 import {ToastNotificationContext} from "@/common/contexts/ToastNotification";

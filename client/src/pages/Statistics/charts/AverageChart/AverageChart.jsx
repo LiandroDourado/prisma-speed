@@ -1,5 +1,5 @@
 import StatisticContainer from "@/pages/Statistics/components/StatisticContainer";
-import {FontAwesomeIcon} from "@fortawesome/react-fontawesome";
+import {FontAwesomeIcon} from "@/common/components/Icon";
 import {faGauge, faMinusCircle, faPlusCircle} from "@fortawesome/free-solid-svg-icons";
 import {useContext} from "react";
 import {t} from "i18next";

@@ -7,7 +7,7 @@ import Speedtest from "../Speedtest";
 import {getIconBySpeed} from "@/common/utils/TestUtil";
 import "./styles.sass";
 import {t} from "i18next";
-import {FontAwesomeIcon} from "@fortawesome/react-fontawesome";
+import {FontAwesomeIcon} from "@/common/components/Icon";
 import {faArrowUp} from "@fortawesome/free-solid-svg-icons";
 
 const TestArea = () => {
@@ -138,7 +138,7 @@ const TestArea = () => {
 
             {showBackToTop && createPortal(
                 <button className="back-to-top-button" onClick={scrollToTop} aria-label={t("common.back_to_top")}>
-                    <FontAwesomeIcon icon={faArrowUp}/>
+                    <FontAwesomeIcon icon={faArrowUp} plain/>
                 </button>, document.body)}
 
             <div className="speedtest-area" ref={containerRef}>

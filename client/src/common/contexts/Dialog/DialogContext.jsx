@@ -1,6 +1,6 @@
 import React, {useCallback, useEffect, useRef, useState} from "react";
 import {createPortal} from "react-dom";
-import {FontAwesomeIcon} from "@fortawesome/react-fontawesome";
+import {FontAwesomeIcon} from "@/common/components/Icon";
 import {faClose} from "@fortawesome/free-solid-svg-icons";
 import "./styles.sass";
 

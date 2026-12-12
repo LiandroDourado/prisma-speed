@@ -1,5 +1,5 @@
 import React from "react";
-import {FontAwesomeIcon} from "@fortawesome/react-fontawesome";
+import {FontAwesomeIcon} from "@/common/components/Icon";
 import "./styles.sass";
 
 export const SelectableList = ({children, className = "", ...rest}) => (

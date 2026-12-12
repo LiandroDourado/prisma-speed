@@ -1,4 +1,4 @@
-import {FontAwesomeIcon} from "@fortawesome/react-fontawesome";
+import {FontAwesomeIcon} from "@/common/components/Icon";
 import {faExclamationTriangle} from "@fortawesome/free-solid-svg-icons";
 import {useNavigate, useRouteError, isRouteErrorResponse} from "react-router-dom";
 import {useTranslation} from "react-i18next";

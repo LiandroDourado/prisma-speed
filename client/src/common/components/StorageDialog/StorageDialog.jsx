@@ -2,7 +2,7 @@ import "./styles.sass";
 import React, {useEffect, useState} from "react";
 import {Dialog, DialogHeader, DialogBody} from "@/common/contexts/Dialog";
 import {t} from "i18next";
-import {FontAwesomeIcon} from "@fortawesome/react-fontawesome";
+import {FontAwesomeIcon} from "@/common/components/Icon";
 import {faDatabase, faGauge, faScrewdriverWrench} from "@fortawesome/free-solid-svg-icons";
 import Speedtests from "./tabs/Speedtests";
 import Configuration from "./tabs/Configuration";

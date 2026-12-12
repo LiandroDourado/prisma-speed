@@ -1,7 +1,7 @@
 import React, {createContext, useRef, useState} from "react";
 import {faExclamationTriangle} from "@fortawesome/free-solid-svg-icons";
 import "./styles.sass";
-import {FontAwesomeIcon} from "@fortawesome/react-fontawesome";
+import {FontAwesomeIcon} from "@/common/components/Icon";
 
 export const ToastNotificationContext = createContext({});
 

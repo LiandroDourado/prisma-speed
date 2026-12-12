@@ -1,6 +1,6 @@
 import React, {useContext, useState} from "react";
 import {Dialog, DialogHeader, DialogBody, DialogFooter} from "@/common/contexts/Dialog";
-import {FontAwesomeIcon} from "@fortawesome/react-fontawesome";
+import {FontAwesomeIcon} from "@/common/components/Icon";
 import {faCheck, faClock, faGauge, faMoon, faPalette, faSun} from "@fortawesome/free-solid-svg-icons";
 import {t} from "i18next";
 import {ToastNotificationContext} from "@/common/contexts/ToastNotification";

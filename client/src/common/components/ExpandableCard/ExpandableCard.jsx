@@ -1,4 +1,4 @@
-import {FontAwesomeIcon} from "@fortawesome/react-fontawesome";
+import {FontAwesomeIcon} from "@/common/components/Icon";
 import {faChevronDown, faChevronUp} from "@fortawesome/free-solid-svg-icons";
 import {useState} from "react";
 import "./styles.sass";

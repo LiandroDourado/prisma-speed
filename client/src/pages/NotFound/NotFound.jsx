@@ -1,4 +1,4 @@
-import {FontAwesomeIcon} from "@fortawesome/react-fontawesome";
+import {FontAwesomeIcon} from "@/common/components/Icon";
 import {faQuestion} from "@fortawesome/free-solid-svg-icons";
 import {useTranslation} from "react-i18next";
 import "./styles.sass";

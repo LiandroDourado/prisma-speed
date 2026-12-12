@@ -1,7 +1,7 @@
 import {getLocale} from "@/i18n";
 import StatisticContainer from "@/pages/Statistics/components/StatisticContainer";
 import {t} from "i18next";
-import {FontAwesomeIcon} from "@fortawesome/react-fontawesome";
+import {FontAwesomeIcon} from "@/common/components/Icon";
 import {faCircleExclamation, faGaugeHigh, faStopwatch} from "@fortawesome/free-solid-svg-icons";
 import "./styles.sass";
 

@@ -1,5 +1,5 @@
 import StatisticContainer from "@/pages/Statistics/components/StatisticContainer";
-import {FontAwesomeIcon} from "@fortawesome/react-fontawesome";
+import {FontAwesomeIcon} from "@/common/components/Icon";
 import {faArrowDown, faArrowUp, faPingPongPaddleBall, faWaveSquare} from "@fortawesome/free-solid-svg-icons";
 import "./styles.sass";
 import {getIconBySpeed} from "@/common/utils/TestUtil";

@@ -4,7 +4,7 @@ import React, { useEffect, useState } from "react";
 import { t } from "i18next";
 import { faHeart } from "@fortawesome/free-solid-svg-icons";
 import { faGithub } from "@fortawesome/free-brands-svg-icons";
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {FontAwesomeIcon} from "@/common/components/Icon";
 import { jsonRequest } from "@/common/utils/RequestUtil";
 import { PROJECT_URL } from "@/index";
 

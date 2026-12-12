@@ -1,5 +1,5 @@
 import { useEffect, useCallback } from "react";
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {FontAwesomeIcon} from "@/common/components/Icon";
 import { faXmark } from "@fortawesome/free-solid-svg-icons";
 import "./styles.sass";
 

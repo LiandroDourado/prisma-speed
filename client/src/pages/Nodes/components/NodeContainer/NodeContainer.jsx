@@ -1,5 +1,5 @@
 import "./styles.sass";
-import {FontAwesomeIcon} from "@fortawesome/react-fontawesome";
+import {FontAwesomeIcon} from "@/common/components/Icon";
 import {
     faArrowDown,
     faArrowUp,

@@ -4,7 +4,7 @@ import React, {useContext, useEffect, useState} from "react";
 import {t} from "i18next";
 import i18n from "i18next";
 import {faCheck, faCircleNodes, faExclamationTriangle, faFloppyDisk, faTrash, faTrashArrowUp} from "@fortawesome/free-solid-svg-icons";
-import {FontAwesomeIcon} from "@fortawesome/react-fontawesome";
+import {FontAwesomeIcon} from "@/common/components/Icon";
 import {deleteRequest, jsonRequest, patchRequest, putRequest} from "@/common/utils/RequestUtil";
 import {v4 as uuid} from 'uuid';
 import {ConfigContext} from "@/common/contexts/Config";

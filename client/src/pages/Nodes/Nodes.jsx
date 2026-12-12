@@ -7,7 +7,7 @@ import {t} from "i18next";
 import CreateNodeDialog from "@/pages/Nodes/components/CreateNodeDialog";
 import {ConfigContext} from "@/common/contexts/Config";
 import {useAlert} from "@/common/contexts/Alert";
-import {FontAwesomeIcon} from "@fortawesome/react-fontawesome";
+import {FontAwesomeIcon} from "@/common/components/Icon";
 import {faPlus} from "@fortawesome/free-solid-svg-icons";
 
 export const Nodes = () => {

@@ -1,6 +1,6 @@
 import {useContext} from "react";
 import {NavLink} from "react-router-dom";
-import {FontAwesomeIcon} from "@fortawesome/react-fontawesome";
+import {FontAwesomeIcon} from "@/common/components/Icon";
 import {faChartLine, faListUl, faServer, faTableCellsLarge} from "@fortawesome/free-solid-svg-icons";
 import {t} from "i18next";
 import {ConfigContext} from "@/common/contexts/Config";

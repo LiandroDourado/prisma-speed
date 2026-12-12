@@ -1,5 +1,5 @@
 import React, {forwardRef, useContext, useRef, useImperativeHandle} from "react";
-import {FontAwesomeIcon} from "@fortawesome/react-fontawesome";
+import {FontAwesomeIcon} from "@/common/components/Icon";
 import {
     faArrowDown, faArrowUp, faClockRotateLeft, faClose,
     faInfo, faPingPongPaddleBall, faTrashCan, faWaveSquare

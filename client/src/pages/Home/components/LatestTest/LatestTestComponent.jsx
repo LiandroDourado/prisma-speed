@@ -1,6 +1,6 @@
 import {useContext, useEffect, useState} from "react";
 import {faArrowDown, faArrowUp, faClockRotateLeft, faPingPongPaddleBall, faWaveSquare} from "@fortawesome/free-solid-svg-icons";
-import {FontAwesomeIcon} from "@fortawesome/react-fontawesome";
+import {FontAwesomeIcon} from "@/common/components/Icon";
 import {generateRelativeTime} from "./utils";
 import {StatusContext} from "@/common/contexts/Status";
 import {useAlert} from "@/common/contexts/Alert";

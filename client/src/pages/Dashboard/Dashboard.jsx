@@ -2,6 +2,7 @@ import {useCallback, useContext, useEffect, useMemo, useState} from "react";
 import {useNavigate} from "react-router-dom";
 import {t} from "i18next";
 import ChartWrapper from "@/common/components/ChartWrapper";
+import {iconFile} from "@/common/components/Icon";
 import {jsonRequest} from "@/common/utils/RequestUtil";
 import {ThemeContext} from "@/common/contexts/Theme";
 import {ConfigContext} from "@/common/contexts/Config";
@@ -227,10 +228,10 @@ const Dashboard = () => {
 
     const cur = data.current, prev = data.previous;
     const kpis = [
-        {key: "download", label: t("latest.down"), color: colors.down, value: speed(cur.download), unit, higherIsBetter: true, prev: speed(prev.download), pct: true},
-        {key: "upload", label: t("latest.up"), color: colors.up, value: speed(cur.upload), unit, higherIsBetter: true, prev: speed(prev.upload), pct: true},
-        {key: "ping", label: t("latest.ping"), color: colors.ping, value: cur.ping, unit: "ms", higherIsBetter: false, prev: prev.ping},
-        {key: "jitter", label: t("latest.jitter"), color: colors.muted, value: cur.jitter, unit: "ms", higherIsBetter: false, prev: prev.jitter}
+        {key: "download", icon: "download", label: t("latest.down"), color: colors.down, value: speed(cur.download), unit, higherIsBetter: true, prev: speed(prev.download), pct: true},
+        {key: "upload", icon: "upload", label: t("latest.up"), color: colors.up, value: speed(cur.upload), unit, higherIsBetter: true, prev: speed(prev.upload), pct: true},
+        {key: "ping", icon: "ping", label: t("latest.ping"), color: colors.ping, value: cur.ping, unit: "ms", higherIsBetter: false, prev: prev.ping},
+        {key: "jitter", icon: "jitter", label: t("latest.jitter"), color: colors.muted, value: cur.jitter, unit: "ms", higherIsBetter: false, prev: prev.jitter}
     ];
 
     const deltaOf = (k) => {
@@ -272,7 +273,7 @@ const Dashboard = () => {
                     const d = deltaOf(k);
                     return (
                         <div className="dash-card kpi" key={k.key}>
-                            <div className="kpi-label"><span className="sw" style={{background: k.color}}/>{k.label} · {t("dashboard.avg_30d")}</div>
+                            <div className="kpi-label"><img className="kpi-icon" src={iconFile(k.icon)} alt=""/>{k.label} · {t("dashboard.avg_30d")}</div>
                             <div className="kpi-val">{fmt(k.value)}<small>{k.unit}</small></div>
                             {d ? <div className={"kpi-delta " + (d.better ? "good" : "bad")}>{d.up ? "▲" : "▼"} {d.text} <span>{t("dashboard.vs_prev")}</span></div>
                                 : <div className="kpi-delta"><span>{t("dashboard.no_compare")}</span></div>}

@@ -1,4 +1,4 @@
-import {FontAwesomeIcon} from "@fortawesome/react-fontawesome";
+import {FontAwesomeIcon} from "@/common/components/Icon";
 import {faChevronDown, faPlus} from "@fortawesome/free-solid-svg-icons";
 import {useState, useRef, useLayoutEffect} from "react";
 import {createPortal} from "react-dom";
